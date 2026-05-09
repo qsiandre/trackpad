@@ -1,0 +1,12 @@
+[package]
+name = "tps65_worker"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "tps65_worker"
+path = "src/main.rs"
+
+[dependencies]
+rppal = "0.19"
+serde_json = "1"
